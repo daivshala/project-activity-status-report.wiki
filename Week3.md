@@ -9,7 +9,7 @@
       * **Status:** Done
       * **Link:** https://daivshala.github.io/ 
       * **References:** https://fedoramagazine.org/make-github-pages-blog-with-pelican/
-   2. Write blog posts on git
+   2. **Write blog posts on git**
       * **Status:** Done
       * **Link:** https://daivshala.github.io
 
