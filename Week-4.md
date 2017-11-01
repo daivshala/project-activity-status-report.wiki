@@ -4,7 +4,7 @@
 ## Date: 07/10/2017 to 14/10/2017
 ***
 
-### Task accomplishment description for week 4 as fallows:
+### Task accomplishment description for week 4 as follows:
    1. **Write posts on IRC**
       * Status: In progress
    2. **Study Python book and push programs into github repoitory.**
