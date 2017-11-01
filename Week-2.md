@@ -2,7 +2,7 @@
 ***
 Date: 22/09/2017 to 28/09/2017
 ***
-## Task accomplishment description for week 2 as fallows:
+## Task accomplishment description for week 2 as follows:
 
    1. **Write blog on  learning.**
       * **Status:** Done
